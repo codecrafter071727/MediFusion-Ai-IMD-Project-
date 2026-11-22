@@ -6,6 +6,9 @@ DISCLAIMER: This is an educational/research clinical decision-support prototype.
 It is NOT a definitive medical diagnostic tool.
 """
 
+import utils.net
+import utils.clients
+import utils.http_session
 import utils.transport
 import utils.session
 import os
